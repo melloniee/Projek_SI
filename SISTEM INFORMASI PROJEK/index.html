@@ -1,0 +1,65 @@
+<!doctype html>
+<html lang="id">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Kantin Adelia – Kasir & Rekap</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <div class="app-shell">
+      <!-- Top Header -->
+      <header class="topbar">
+        <div class="topbar-left">
+          <button type="button" class="icon-btn" id="menuToggle" aria-label="Menu navigasi"><span></span><span></span><span></span></button>
+          <div class="brand">
+            <span class="logo">A</span>
+            <div>
+              <b>Kantin Adelia</b>
+              <small id="syncInfo">Kasir &amp; rekap harian</small>
+            </div>
+          </div>
+        </div>
+
+        <div class="search-wrap" id="searchWrap">
+          <span class="search-ico" aria-hidden="true">⌕</span>
+          <input id="searchMenu" type="search" placeholder="Cari menu lauk atau minuman..." aria-label="Cari menu" />
+        </div>
+
+        <div class="topbar-right">
+          <div class="role-pill">
+            <span id="roleLabel">Peran: Kasir</span>
+            <button id="roleBtn" type="button" class="ghost sm">Masuk sebagai Owner</button>
+          </div>
+          <button type="button" class="cart-badge" id="jumpCart" title="Lihat pesanan">
+            <span>🛒</span>
+            <i id="cartCount">0</i>
+          </button>
+        </div>
+      </header>
+
+      <!-- Navigation Bar -->
+      <nav id="nav" class="nav-strip" aria-label="Navigasi utama"></nav>
+
+      <!-- Main Workspace -->
+      <div class="workspace">
+        <main id="view" class="main-area"></main>
+
+        <!-- Right Order / Cart Panel (tampil saat di halaman Kasir) -->
+        <aside class="cart-panel" id="cartPanel" aria-label="Pesanan aktif">
+          <div class="cart-head">
+            <h2>Pesanan Saya</h2>
+            <button type="button" class="clear-btn" id="clearCart" title="Kosongkan pesanan">✕</button>
+          </div>
+          <div id="bill" class="cart-body"></div>
+        </aside>
+      </div>
+    </div>
+
+    <dialog id="dlg"></dialog>
+    <div id="toast" role="status"></div>
+    <script src="script.js"></script>
+  </body>
+</html>
